@@ -26,7 +26,9 @@
 ## 🔥 Progress
 <details>
 <summary>1️⃣ 1주차 Progress</summary>
-- [[1주차] 데일리 스크럼(2021.10.26)]()
+  <ul>
+    <li><a href="">[1주차] 데일리 스크럼(2021.10.26)</a></li>
+  </ul>
 </details>
 
 <details>
