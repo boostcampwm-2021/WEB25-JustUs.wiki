@@ -28,20 +28,25 @@
 ## 🔥 Progress
 <details>
 <summary>📕 1주차 Progress</summary>
-- [1주차] 데일리 스크럼(2021.10.26)
+- [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <summary>📕 2주차 Progress</summary>
+- [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <summary>📕 3주차 Progress</summary>
+- [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <summary>📕 4주차 Progress</summary>
+- [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <summary>📕 5주차 Progress</summary>
+- [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <summary>📕 6주차 Progress</summary>
+- [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
