@@ -29,5 +29,7 @@
 <details>
 <summary>📕 1주차 Progress</summary>
 - [1주차] 데일리 스크럼(2021.10.26)
-
+<div markdown="1">       
+  {토글리스트의 content}
+</div>
 </details>
