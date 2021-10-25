@@ -25,33 +25,33 @@
 
 ## 🔥 Progress
 <details>
-<summary>📕 1주차 Progress</summary>
+<summary>1️⃣ 1주차 Progress</summary>
 - [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <details>
-<summary>📕 2주차 Progress</summary>
+<summary>2️⃣ 2주차 Progress</summary>
 - [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <details>
-<summary>📕 3주차 Progress</summary>
+<summary>3️⃣ 3주차 Progress</summary>
 - [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <details>
-<summary>📕 4주차 Progress</summary>
+<summary>4️⃣ 4주차 Progress</summary>
 - [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <details>
-<summary>📕 5주차 Progress</summary>
+<summary>5️⃣ 5주차 Progress</summary>
 - [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 <details>
-<summary>📕 6주차 Progress</summary>
-- [[1주차] 데일리 스크럼(2021.10.26)](ddd)
+<summary>6️⃣ 6주차 Progress</summary>
+- [[1주차] 데일리 스크럼(2021.10.26)]()
 </details>
 
 ## 📚 학습 정리 공유
