@@ -27,8 +27,7 @@
 
 ## 🔥 Progress
 <details>
-<summary>여기를 눌러주세요</summary>     
-
-😎숨겨진 내용😎
+<summary>📕 1주차 Progress</summary>
+[[1주차] 데일리 스크럼(2021.10.26)]()
 
 </details>
