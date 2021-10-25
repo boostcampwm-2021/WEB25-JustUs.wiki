@@ -4,7 +4,7 @@
 <br />
 
 # ✨ Info
-[About Us](https://tulip-primula-da4.notion.site/About-Us-aa5557e228d9469d989a79486355dd2a)
+[About Us](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/About-As)
 []
 
 # 🗓 Planning
