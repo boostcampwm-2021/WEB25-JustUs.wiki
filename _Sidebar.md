@@ -3,7 +3,7 @@
 ## ✨ Info
 [About Us](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/About-As)
 
-## Team Rules
+## 🤙 Team Rules
 [Ground Rule]()
 
 [Git branch 전략]()
