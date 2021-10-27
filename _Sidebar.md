@@ -4,7 +4,7 @@
 [About Us](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/About-As)
 
 ## 🤙 Team Rules
-[Ground Rule]()
+[Ground Rule](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/Ground-Rule)
 
 [Git branch 전략]()
 
