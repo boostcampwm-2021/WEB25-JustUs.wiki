@@ -17,7 +17,7 @@
 
 [API 명세서]()
 
-[백로그]()
+[백로그](https://docs.google.com/spreadsheets/d/1O0KVQS-9T7NtzKAaoRMLuIRXmJQ5TcNF2bS59sPKqkc/edit#gid=0)
 
 [와이어 프레임](https://www.figma.com/file/SnJ8Zfu03fhibppBid6mew/%EC%9A%B0%EB%A6%AC%EB%81%BC%EB%A6%AC?node-id=5%3A5)
 
