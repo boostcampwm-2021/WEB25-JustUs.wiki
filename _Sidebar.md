@@ -19,7 +19,7 @@
 
 [백로그]()
 
-[와이어 프레임]()
+[와이어 프레임](https://www.figma.com/file/SnJ8Zfu03fhibppBid6mew/%EC%9A%B0%EB%A6%AC%EB%81%BC%EB%A6%AC?node-id=5%3A5)
 
 ## 📜 Project
 [기술 스택]()
