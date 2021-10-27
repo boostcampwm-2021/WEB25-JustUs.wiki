@@ -22,7 +22,7 @@
 [와이어 프레임](https://www.figma.com/file/SnJ8Zfu03fhibppBid6mew/%EC%9A%B0%EB%A6%AC%EB%81%BC%EB%A6%AC?node-id=5%3A5)
 
 ## 📜 Project
-[기술 스택]()
+[기술 스택](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 [자료실]()
 
