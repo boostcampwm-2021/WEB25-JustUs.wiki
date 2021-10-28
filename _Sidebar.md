@@ -6,7 +6,7 @@
 ## 🤙 Team Rules
 [Ground Rule](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/Ground-Rule)
 
-[GitHub 전략]()
+[GitHub 전략](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/GitHub-%EC%A0%84%EB%9E%B5)
 
 [코드 컨벤션]()
 
