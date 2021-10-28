@@ -71,9 +71,9 @@
 
 ex) Feat: 기능
 
-		설명(왜 이렇게 수정했는지)
+설명(왜 이렇게 수정했는지)
 
-		#이슈번호
+#이슈번호
 ```
 
 📜 커밋 템플릿 : [https://junwoo45.github.io/2020-02-06-commit_template/](https://junwoo45.github.io/2020-02-06-commit_template/)
