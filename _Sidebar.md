@@ -17,7 +17,7 @@
 
 [API 명세서]()
 
-[ERD]()
+[ERD](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/ERD)
 
 [백로그](https://docs.google.com/spreadsheets/d/1O0KVQS-9T7NtzKAaoRMLuIRXmJQ5TcNF2bS59sPKqkc/edit#gid=0)
 
