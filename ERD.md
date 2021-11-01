@@ -1,5 +1,4 @@
 ![](https://user-images.githubusercontent.com/34854154/139679414-a1dedba7-74b0-46db-acdf-524c07cf30b4.png)
-
 # ERD 수정 내역
 ## 2021.11.01
 - post_title: (기존)10자 -> (수정 후)50자로 수정
@@ -11,3 +10,4 @@
 ## 2021.10.31
 - pk type을 INT -> BIGINT로 수정 (row가 많아질 것을 대비)
 - 로깅용 created_at, updated_at 컬럼 추가
+
