@@ -15,7 +15,7 @@
 
 [프로젝트 설계]()
 
-[API 명세서]()
+[API 명세서](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 [ERD](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/ERD)
 
