@@ -10,4 +10,4 @@
 - pk type을 INT -> BIGINT로 수정 (row가 많아질 것을 대비)
 - 로깅용 created_at, updated_at 컬럼 추가
 
-![](https://user-images.githubusercontent.com/48939876/139678856-974f0307-0eb9-49fe-9c36-10a5cc06e15b.png)
+![](https://user-images.githubusercontent.com/34854154/139679414-a1dedba7-74b0-46db-acdf-524c07cf30b4.png)
