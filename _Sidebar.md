@@ -26,9 +26,9 @@
 ## 📜 Project
 [기술 스택](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
-[자료실]()
+[<strike>자료실</strike>]()
 
-[고민거리]()
+[<strike>고민거리</strike>]()
 
 ## 🔥 Progress
 <details>
