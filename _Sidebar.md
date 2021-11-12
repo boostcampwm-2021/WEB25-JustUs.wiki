@@ -65,7 +65,7 @@
     <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(2021.11.10)">[3주차] 데일리 스크럼(2021.11.10)</a></li>
     <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC-%ED%9A%8C%EC%9D%98(2021.11.10)">[3주차] 멘토님과 회의(2021.11.10)</a></li>
     <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(2021.11.11)">[3주차] 데일리 스크럼(2021.11.11)</a></li>
-    <li><a href="">[3주차] 피어 세션(2021.11.12)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98(2021.11.12)">[3주차] 피어 세션(2021.11.12)</a></li>
     <li><a href="">[3주차] 팀 회고(2021.11.12)</a></li>
   </ul>
 </details>
