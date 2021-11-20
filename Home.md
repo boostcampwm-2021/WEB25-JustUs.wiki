@@ -9,7 +9,7 @@
 
 ## 💌 프로젝트 소개
 <p align="center">
-    <img src="http://dl.dropbox.com/s/s4l1xo7nnkw1mf3/%EA%B7%B8%EB%A6%BC1.png">
+    <img src="http://dl.dropbox.com/s/s4l1xo7nnkw1mf3/%EA%B7%B8%EB%A6%BC1.png" width="500">
 </p>
 
 <br>
