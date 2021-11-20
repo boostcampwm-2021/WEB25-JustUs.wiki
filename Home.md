@@ -9,7 +9,7 @@
 
 ## 💌 프로젝트 소개
 <p align="center">
-    <img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/69e7c180-4073-4cb1-a400-e1fb20c8ca19/%EA%B9%90%EB%B6%80.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211028%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211028T153026Z&X-Amz-Expires=86400&X-Amz-Signature=76837d49416461c9861da94619366892194ae8a300f7849afcf989aaad68294f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25EA%25B9%2590%25EB%25B6%2580.png%22">
+    <img src="http://dl.dropbox.com/s/s4l1xo7nnkw1mf3/%EA%B7%B8%EB%A6%BC1.png">
 </p>
 
 <br>
