@@ -57,7 +57,7 @@
 <br>
 
 <p align="center">
-  <img src="http://dl.dropbox.com/s/8ajo6a7acdtddww/nine.png" />
+  <img src="http://dl.dropbox.com/s/4nbmym7wfnunde2/nine.png" />
 </p>
     
 - [그라운드 룰](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/Ground-Rule)
