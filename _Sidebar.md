@@ -79,7 +79,7 @@
     <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC(2021.11.18)">[4주차] 데일리 스크럼(2021.11.18)</a></li>
     <li><a href="">[4주차] 피어 세션(2021.11.19)</a></li>
     <li><a href="">[4주차] 팀 회고(2021.11.19)</a></li>
-    <li><a href="">[4주차] 멘토님과 회의(2021.11.19)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EB%A9%98%ED%86%A0%EB%8B%98%EA%B3%BC-%ED%9A%8C%EC%9D%98(2021.11.19)">[4주차] 멘토님과 회의(2021.11.19)</a></li>
   </ul>
 </details>
 
