@@ -100,7 +100,7 @@
 <details>
 <summary>6️⃣ 6주차 Progress</summary>
   <ul>
-    <li><a href="">[6주차] 최종 계획 회의(2021.11.29)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98(2021.11.29)">[6주차] 주간 스프린트 계획 회의(2021.11.29)</a></li>
     <li><a href="">[6주차] 멘토님과 회의(2021.11.29)</a></li>
     <li><a href="">[6주차] 데일리 스크럼(2021.11.30)</a></li>
     <li><a href="">[6주차] 데일리 스크럼(2021.12.01)</a></li>
