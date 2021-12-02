@@ -127,9 +127,9 @@
 <summary>1️⃣ 1주차 Meetings</summary>
   <ul>
     <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.10.25)">[1주차] 회의(2021.10.25)</a></li>
-    <li><a href="">[1주차] 회의(2021.10.26)</a></li>
-    <li><a href="">[1주차] 회의(2021.10.27)</a></li>
-    <li><a href="">[1주차] 회의(2021.10.28)</a></li>
-    <li><a href="">[1주차] 회의(2021.10.29)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.10.26)">[1주차] 회의(2021.10.26)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.10.27)">[1주차] 회의(2021.10.27)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.10.28)">[1주차] 회의(2021.10.28)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.10.29)">[1주차] 회의(2021.10.29)</a></li>
   </ul>
 </details>
