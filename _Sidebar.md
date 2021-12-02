@@ -109,3 +109,12 @@
     <li><a href="">[6주차] 팀 회고(2021.12.03)</a></li>
   </ul>
 </details>
+
+## ⏳ Meetings
+
+<details>
+<summary>0️⃣ 0주차 회의록</summary>
+  <ul>
+    <li><a href="">[0주차] 회의(2021.10.18)</a></li>
+  </ul>
+</details>
