@@ -11,8 +11,6 @@
 [<strike>코드 컨벤션</strike>]()
 
 ## 🗓 Planning
-[<strike>요구 사항</strike>]()
-
 [프로젝트 설계](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
 [API 명세](https://justus.kr/api/)
@@ -28,7 +26,7 @@
 
 [자료실](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%EC%9E%90%EB%A3%8C%EC%8B%A4)
 
-[<strike>고민거리</strike>]()
+[고민거리](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%EA%B3%A0%EB%AF%BC%EA%B1%B0%EB%A6%AC)
 
 ## 🔥 Progress
 <details>
