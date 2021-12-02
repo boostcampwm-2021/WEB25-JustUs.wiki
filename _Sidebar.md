@@ -155,21 +155,20 @@
 <details>
 <summary>4️⃣ 4주차 Meetings</summary>
   <ul>
-    <li><a href="">[4주차] 회의(2021.11.20)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.11.20)">[4주차] 회의(2021.11.20)</a></li>
   </ul>
 </details>
 
 <details>
 <summary>5️⃣ 5주차 Meetings</summary>
   <ul>
-    <li><a href="">[5주차] 회의(2021.11.24)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.11.24)">[5주차] 회의(2021.11.24)</a></li>
   </ul>
 </details>
 
 <details>
 <summary>6️⃣ 6주차 Meetings</summary>
   <ul>
-    <li><a href="">[6주차] 회의(2021.12.01)</a></li>
-    <li><a href="">[6주차] 회의(2021.12.02)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.12.01)">[6주차] 회의(2021.12.01)</a></li>
   </ul>
 </details>
