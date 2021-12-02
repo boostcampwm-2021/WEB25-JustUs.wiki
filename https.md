@@ -1,0 +1,3 @@
+[https://github.com/woowacourse-teams/2020-songpa-people/wiki/HTTPS-원리와-설정-방법](https://github.com/woowacourse-teams/2020-songpa-people/wiki/HTTPS-%EC%9B%90%EB%A6%AC%EC%99%80-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
+
+[https://velog.io/@twkim8548/Nginx에서-SSL-적용해서-Https-로-접속-되게-해볼까](https://velog.io/@twkim8548/Nginx%EC%97%90%EC%84%9C-SSL-%EC%A0%81%EC%9A%A9%ED%95%B4%EC%84%9C-Https-%EB%A1%9C-%EC%A0%91%EC%86%8D-%EB%90%98%EA%B2%8C-%ED%95%B4%EB%B3%BC%EA%B9%8C)
