@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/34854154/139679414-a1dedba7-74b0-46db-acdf-524c07cf30b4.png)
+![](http://dl.dropbox.com/s/hrhlciv9a7rbk4h/image.png)
 # ERD 수정 내역
 ## 2021.11.01
 - post_title: (기존)10자 -> (수정 후)50자로 수정
