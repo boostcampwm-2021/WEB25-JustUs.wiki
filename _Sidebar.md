@@ -1,4 +1,4 @@
-## 🍌 Home 
+## 🍇 Home 
 [Home](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki)
 ## ✨ Info
 [About Us](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/About-Us)
