@@ -145,8 +145,9 @@
 <details>
 <summary>3️⃣ 3주차 Meetings</summary>
   <ul>
-    <li><a href="">[3주차] 회의(2021.11.11)</a></li>
-    <li><a href="">[3주차] 회의(2021.11.11)</a></li>
-    <li><a href="">[3주차] 회의(2021.11.11)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.11.11)">[3주차] 회의(2021.11.11)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.11.15)">[3주차] 회의(2021.11.15)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.11.16)">[3주차] 회의(2021.11.16)</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%ED%9A%8C%EC%9D%98(2021.11.19)">[3주차] 회의(2021.11.19)</a></li>
   </ul>
 </details>
