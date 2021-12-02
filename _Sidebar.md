@@ -13,7 +13,7 @@
 ## 🗓 Planning
 [<strike>요구 사항</strike>]()
 
-[<strike>프로젝트 설계</strike>]()
+[프로젝트 설계](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
 [API 명세서](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
