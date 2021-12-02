@@ -8,8 +8,6 @@
 
 [GitHub 전략](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/GitHub-%EC%A0%84%EB%9E%B5)
 
-[<strike>코드 컨벤션</strike>]()
-
 ## 🗓 Planning
 [프로젝트 설계](https://github.com/boostcampwm-2021/WEB25-JustUs/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84)
 
